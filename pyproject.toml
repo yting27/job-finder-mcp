@@ -1,0 +1,10 @@
+[project]
+name = "rag-jobs"
+version = "0.1.0"
+description = "Script to collect job information"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "selenium>=4.35.0",
+    "setuptools>=80.9.0"
+]
